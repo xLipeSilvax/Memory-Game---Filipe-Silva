@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Memory Game</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="game-header">
+    <h1>Memory Game!</h1>
+    <button id="botao-musica" type="button">Reproduzir música</button>
+  </header>
+
+  <main>
+    <section class="memory-game" aria-label="Tabuleiro do jogo da memória">
+      
+      <div class="memory-card" data-framework="anunnaki">
+        <img class="front-face" src="img/anunnaki.jpeg" alt="Anunnaki" />
+        <img class="back-face" src="img/I-want-to-believe.png" alt="Verso da carta" />
+      </div>
+      <div class="memory-card" data-framework="anunnaki">
+        <img class="front-face" src="img/anunnaki.jpeg" alt="Anunnaki" />
+        <img class="back-face" src="img/I-want-to-believe.png" alt="Verso da carta" />
+      </div>
+
+      <div class="memory-card" data-framework="arcturianos">
+        <img class="front-face" src="img/arcturianos.jpeg" alt="Arcturianos" />
+        <img class="back-face" src="img/I-want-to-believe.png" alt="Verso da carta" />
+      </div>
+      <div class="memory-card" data-framework="arcturianos">
+        <img class="front-face" src="img/arcturianos.jpeg" alt="Arcturianos" />
+        <img class="back-face" src="img/I-want-to-believe.png" alt="Verso da carta" />
+      </div>
+
+      <div class="memory-card" data-framework="brancos-altos">
+        <img class="front-face" src="img/brancos-altos.jpeg" alt="Brancos Altos" />
+        <img class="back-face" src="img/I-want-to-believe.png" alt="Verso da carta" />
+      </div>
+      <div class="memory-card" data-framework="brancos-altos">
+        <img class="front-face" src="img/brancos-altos.jpeg" alt="Brancos Altos" />
+        <img class="back-face" src="img/I-want-to-believe.png" alt="Verso da carta" />
+      </div>
+
+      <div class="memory-card" data-framework="reptilianos">
+        <img class="front-face" src="img/reptilianos.jpeg" alt="Reptilianos" />
+        <img class="back-face" src="img/I-want-to-believe.png" alt="Verso da carta" />
+      </div>
+      <div class="memory-card" data-framework="reptilianos">
+        <img class="front-face" src="img/reptilianos.jpeg" alt="Reptilianos" />
+        <img class="back-face" src="img/I-want-to-believe.png" alt="Verso da carta" />
+      </div>
+
+      <div class="memory-card" data-framework="greys">
+        <img class="front-face" src="img/greys.jpeg" alt="Greys" />
+        <img class="back-face" src="img/I-want-to-believe.png" alt="Verso da carta" />
+      </div>
+      <div class="memory-card" data-framework="greys">
+        <img class="front-face" src="img/greys.jpeg" alt="Greys" />
+        <img class="back-face" src="img/I-want-to-believe.png" alt="Verso da carta" />
+      </div>
+
+      <div class="memory-card" data-framework="insetoides">
+        <img class="front-face" src="img/insetoides.jpeg" alt="Insetoides" />
+        <img class="back-face" src="img/I-want-to-believe.png" alt="Verso da carta" />
+      </div>
+      <div class="memory-card" data-framework="insetoides">
+        <img class="front-face" src="img/insetoides.jpeg" alt="Insetoides" />
+        <img class="back-face" src="img/I-want-to-believe.png" alt="Verso da carta" />
+      </div>
+    
+    </section>
+  </main>
+
+  <audio id="musica-fundo" loop autoplay>
+    <source src="audio/background-song(alien atmosphere).mp3" type="audio/mpeg">
+  </audio>
+  <audio id="som-carta" preload="auto">
+    <source src="audio/som-carta.mp3" type="audio/mpeg">
+  </audio>
+  <audio id="som-match" preload="auto">
+    <source src="audio/som-match.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
